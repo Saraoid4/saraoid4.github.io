@@ -52,7 +52,7 @@ related_publications: algebrelineairepourtous, algebrelineaire
         <div class="col-md-12">
             <h3>TP2: Manipulation et filtrage de signaux audio</h3>
             <ul>
-                <li><a href="/assets/pdf/SLEEL505_TP2.ipynb">Notebook TP2 (.ipynb)</a> </li>
+                <li><a href="/assets/pdf/TP_Signaux.ipynb">Notebook TP1 (.ipynb)</a> </li>
                 <li><a href="/assets/pdf/utils.py">utils (.py)</a></li>
                 <li><a href="/assets/pdf/batterie.wav">batterie.wav</a></li>
             </ul>
